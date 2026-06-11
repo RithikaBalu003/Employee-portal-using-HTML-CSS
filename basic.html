@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Information Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Employee Information Portal</h1>
+        
+            <a href="#about">About</a> |
+            <a href="#employees">Employees</a> 
+            <a href="#register">Register</a> |
+            <a href="#contact">Contact</a>
+        <hr>
+    </header>
+        <!-- About Section -->
+        <section id="about">
+               <h2>About Company</h2>
+            <img src="c:\Users\RITHIKA\Downloads\stackly.jfif" alt="Company Image">
+            <br><br>
+                <p>
+                    Welcome to <strong>Stackly Company</strong>.
+                    We specialize in <em>FullStack Development</em>,
+                    <mark>Data Anaytcs</mark>, and AI solutions.
+                </p>
+                <p>
+                    Current Employees: 150<sup>+</sup><br>
+                    Established Year: 2015
+                </p>   
+        </section>
+        <hr>
+        <!-- Employee Table -->
+        <section id="employees">
+            <h2>Employee Details</h2>
+            <table border>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>Email</th>
+                    </tr>
+                    <tr>
+                        <td>101</td>
+                        <td>Rithika</td>
+                        <td>Development</td>
+                        <td>rithi@123.com</td>
+                    </tr>
+                    <tr>
+                        <td>102</td>
+                        <td>Priya</td>
+                        <td>Testing</td>
+                        <td>priya@456.com</td>
+                    </tr>
+                    <tr>
+                        <td>103</td>
+                        <td>Arun</td>
+                        <td>HR</td>
+                        <td>arun@123.com</td>
+                    </tr>
+                    <tr>
+                        <td colspan="4">Total Employees: 3</td>
+                    </tr>
+            </table>
+        </section>
+        <hr>
+        <!-- Skills -->
+        <section>
+            <h2>Required Skills</h2>
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>SQL</li>
+            </ul>
+            <h3>Training Roadmap</h3>
+            <ol>
+                <li>HTML Basics</li>
+                <li>CSS Styling</li>
+                <li>JavaScript</li>
+                <li>Projects</li>
+            </ol>
+        </section>
+        <hr>
+<!-- Registration Form -->
+        <section id="register">
+            <h2>Employee Registration Form</h2>
+            <form>
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label>Name:</label>
+                    <input type="text" placeholder="Enter Name">
+                    <br><br>
+                    <label>Email:</label>
+                    <input type="email" placeholder="Enter Email">
+                    <br><br>
+                    <label>Phone:</label>
+                    <input type="tel">
+                    <br><br>
+                    <label>Gender:</label>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                    <br><br>
+                    <label>Skills:</label>
+                    <input type="checkbox"> HTML
+                    <input type="checkbox"> CSS
+                    <input type="checkbox"> JavaScript
+                    <br><br>
+                    <label>Department:</label>
+                    <select>
+                        <option>Development</option>
+                        <option>Testing</option>
+                        <option>HR</option>
+                    </select>
+                    <br><br>
+                    <label>Address:</label><br>
+                    <textarea rows="4" cols="30"></textarea>
+                    <br><br>
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+            </form>
+        </section>
+        <hr>
+        <hr>
+        <section id="contact"></section>
+        <h2>Contact Us</h2>
+        <address>
+            Stackly Company<br>
+            Salem, Tamil Nadu<br>
+            Email: stackly@123.com
+        </address>
+        </select>
+</body>
+</html>
